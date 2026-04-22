@@ -11,13 +11,12 @@
   "dependencies": {
     "lucide-react": "^0.511.0",
     "motion": "^12.12.2",
-    "next": "15.1.8",
+    "next": "15.1.11",
     "react": "^19.0.0",
     "languages-module": "./app/modules/languages-module",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    
     "@eslint/eslintrc": "^3",
     "@types/node": "^20",
     "@types/react": "^19",
